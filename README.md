@@ -18,14 +18,14 @@ My software engineering journey, which began in 2017, has provided me with a str
 - 📫 If you like my work and want to support me, via [Bio Link](https://s.id/masb0ymas).
 
 #### Frontend
-- tech: ReactJs, NextJs, AstroJs, Svelte
+- tech: React.js, Next.js, Astro.js, Svelte, Vite.js, Tanstack Router
 - auth: NextAuth, BetterAuth, Web3 Auth
-- ui: Tailwindcss, shadcn, Mantine UI, Ant Design, Styled Component
+- ui: Tailwindcss, shadcn, Mantine UI, Ant Design, Styled Components
 - state: Zustand, Redux
 - other: Tanstack Query, Tanstack Table
 
 #### Backend
-- tech: ExpressJs, ElysiaJs, Go Fiber
+- tech: Express.js, Elysia.js, GoFiber, Gin
 - db: ORM / Raw Query
 - sql: PostgreSQL, MariaDB, MongoDB
 - cache: Redis
@@ -33,9 +33,9 @@ My software engineering journey, which began in 2017, has provided me with a str
 #### DevOps
 - Docker
 - CI/CD
-- Traefik ( proxy ), Nginx
-- Google Cloud Platform ( VM, Artifact, Storage, Cloud Run, Cloud Build )
-- Amazon Web Service ( VM, Aws Registry, S3 )
+- Traefik ( proxy ), Nginx, Apache
+- Google Cloud Platform ( VM, Artefact, Storage, Cloud Run, Cloud Build )
+- Amazon Web Service ( VM, AWS Registry, S3 )
 - Another VPS Provider
 
 #### Badges
