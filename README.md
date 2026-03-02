@@ -5,7 +5,7 @@
 
 My software engineering journey, which began in 2017, has provided me with a strong understanding of software development lifecycle and principles. I've actively pursued opportunities to expand my skill set, including developing junior-level expertise in web3. I excel at tackling complex problems, fostering collaborative team dynamics, and navigating project challenges with a solution-oriented mindset. My capacity to quickly adapt to new technologies and manage stressful situations has consistently proven valuable.
 
-#### Follow Me:
+### Follow Me:
 
 [![Linkedin](https://img.shields.io/badge/Linkedin-Informational?logo=linkedin&color=0A66C2&logoColor=white)](https://www.linkedin.com/in/masb0ymas)
 [![Twitter](https://badges.aleen42.com/src/twitter.svg)](https://twitter.com/masb0ymas)
@@ -17,20 +17,20 @@ My software engineering journey, which began in 2017, has provided me with a str
 - 📫 How to reach me: [n.fajri@mail.com](mailto:n.fajri@mail.com) | [me@masb0ymas.com](mailto:me@masb0ymas.com) 
 - 📫 If you like my work and want to support me, via [Bio Link](https://s.id/masb0ymas).
 
-#### Frontend
+### Frontend
 - tech: React.js, Next.js, Astro.js, Svelte, Vite.js, Tanstack Router
 - auth: NextAuth, BetterAuth, Web3 Auth
 - ui: Tailwindcss, shadcn, Mantine UI, Ant Design, Styled Components
 - state: Zustand, Redux
 - other: Tanstack Query, Tanstack Table
 
-#### Backend
+### Backend
 - tech: Express.js, Elysia.js, GoFiber, Gin
 - db: ORM / Raw Query
 - sql: PostgreSQL, MariaDB, MongoDB
 - cache: Redis
 
-#### DevOps
+### DevOps
 - Docker
 - CI/CD
 - Traefik ( proxy ), Nginx, Apache
@@ -38,7 +38,7 @@ My software engineering journey, which began in 2017, has provided me with a str
 - Amazon Web Service ( VM, AWS Registry, S3 )
 - Another VPS Provider
 
-#### Badges
+### Badges
 ![VSCode](https://badges.aleen42.com/src/visual_studio_code.svg)
 ![Node](https://badges.aleen42.com/src/node.svg)
 ![Eslint](https://badges.aleen42.com/src/eslint.svg)
@@ -60,5 +60,21 @@ My software engineering journey, which began in 2017, has provided me with a str
 ![Postgresql](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![Docker](https://badges.aleen42.com/src/docker.svg)
 
+### My Projects (Starter Kit)
+#### Backend Node/Bun
+- [express-api](https://github.com/masb0ymas/express-api)
+- [express-api-sequelize](https://github.com/masb0ymas/express-api-sequelize)
+- [express-api-typeorm](https://github.com/masb0ymas/express-api-typeorm)
+- [elysia-api](https://github.com/masb0ymas/elysia-api)
+
+#### Backend Golang
+- [gofi](https://github.com/masb0ymas/gofi)
+- [gintama](https://github.com/masb0ymas/gintama)
+
+### My Side Projects
+- [house-of-wizard](https://github.com/masb0ymas/house-of-wizard)
+- [chalista-academy-learn](https://github.com/masb0ymas/chalista-academy-learn)
+- [audiopintar](https://github.com/masb0ymas/audiopintar)
+
 ---
-&copy; 2025 masb0ymas
+&copy; 2026 masb0ymas
