@@ -71,6 +71,9 @@ My software engineering journey, which began in 2017, has provided me with a str
 - [gofi](https://github.com/masb0ymas/gofi)
 - [gintama](https://github.com/masb0ymas/gintama)
 
+#### Frontend
+- [nextjs-starterkit](https://github.com/masb0ymas/nextjs-starterkit)
+
 ### My Side Projects
 - [house-of-wizard](https://github.com/masb0ymas/house-of-wizard)
 - [chalista-academy-learn](https://github.com/masb0ymas/chalista-academy-learn)
