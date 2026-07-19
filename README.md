@@ -65,7 +65,8 @@ My software engineering journey, which began in 2017, has provided me with a str
 - [express-api](https://github.com/masb0ymas/express-api)
 - [express-api-sequelize](https://github.com/masb0ymas/express-api-sequelize)
 - [express-api-typeorm](https://github.com/masb0ymas/express-api-typeorm)
-- [elysia-api](https://github.com/masb0ymas/elysia-api)
+- [hono-api](https://github.com/masb0ymas/hono-api)
+- [hono-api-typeorm](https://github.com/masb0ymas/hono-api-typeorm)
 
 #### Backend Golang
 - [gofi](https://github.com/masb0ymas/gofi)
