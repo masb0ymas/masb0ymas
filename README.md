@@ -62,11 +62,9 @@ My software engineering journey, which began in 2017, has provided me with a str
 
 ### My Projects (Starter Kit)
 #### Backend Node/Bun
-- [express-api](https://github.com/masb0ymas/express-api)
-- [express-api-sequelize](https://github.com/masb0ymas/express-api-sequelize)
-- [express-api-typeorm](https://github.com/masb0ymas/express-api-typeorm)
 - [hono-api](https://github.com/masb0ymas/hono-api)
 - [hono-api-typeorm](https://github.com/masb0ymas/hono-api-typeorm)
+- [honojs-plugins](https://github.com/masb0ymas/honojs-plugins)
 
 #### Backend Golang
 - [gofi](https://github.com/masb0ymas/gofi)
