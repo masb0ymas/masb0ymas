@@ -74,11 +74,13 @@ My software engineering journey, which began in 2017, has provided me with a str
 
 #### Frontend
 - [nextjs-starterkit](https://github.com/masb0ymas/nextjs-starterkit)
+- [vinext-starterkit](https://github.com/masb0ymas/vinext-starterkit)
 
 ### My Side Projects
-- [house-of-wizard](https://github.com/masb0ymas/house-of-wizard)
 - [chalista-academy-learn](https://github.com/masb0ymas/chalista-academy-learn)
 - [audiopintar](https://github.com/masb0ymas/audiopintar)
+
+### [Montara Project](https://github.com/montara-project)
 
 ---
 &copy; 2026 masb0ymas
