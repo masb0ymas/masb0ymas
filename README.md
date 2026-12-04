@@ -60,25 +60,10 @@ My software engineering journey, which began in 2017, has provided me with a str
 ![Postgresql](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![Docker](https://badges.aleen42.com/src/docker.svg)
 
-### My Projects (Starter Kit)
-#### Backend Node/Bun
-- [hono-api](https://github.com/masb0ymas/hono-api)
-- [hono-api-typeorm](https://github.com/masb0ymas/hono-api-typeorm)
-- [honojs-plugins](https://github.com/masb0ymas/honojs-plugins)
-
-#### Backend Golang
-- [gofi](https://github.com/masb0ymas/gofi)
-- [gintama](https://github.com/masb0ymas/gintama)
-
-#### Frontend
-- [nextjs-starterkit](https://github.com/masb0ymas/nextjs-starterkit)
-- [vinext-starterkit](https://github.com/masb0ymas/vinext-starterkit)
-
-### My Side Projects
-- [chalista-academy-learn](https://github.com/masb0ymas/chalista-academy-learn)
-- [audiopintar](https://github.com/masb0ymas/audiopintar)
-
+### Side project is here:
 ### [Montara Project](https://github.com/montara-project)
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=masb0ymas&theme=0)](https://git-wrapped.com/profiles/masb0ymas)
 
 ---
 &copy; 2026 masb0ymas
